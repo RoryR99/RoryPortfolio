@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rory Rampersad | Portfolio</title>
+  <meta name="description" content="Portfolio for Rory Rampersad featuring experience, projects, technical skills, and contact links.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-layer" aria-hidden="true">
+    <div class="grid"></div>
+    <div class="scanlines"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c" id="cursorOrb"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <header class="topbar glass">
+    <a class="brand" href="#top">
+      <span class="brand-mark"></span>
+      <span>RORY // PORTFOLIO</span>
+    </a>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Business Intelligence / Analytics / Software</p>
+        <h1>Rory Rampersad</h1>
+        <p class="subtitle">Business Intelligence Analyst focused on data systems, reporting, and practical software solutions.</p>
+        <div class="typing-console glass">
+          <span>&gt;</span>
+          <span id="heroTyping" class="typing-text"></span>
+        </div>
+        <p class="hero-description">
+          I build reporting systems, clean up messy data, and turn business questions into something teams can use.
+          My background spans analytics, operations, government delivery, and software work.
+        </p>
+        <div class="hero-links">
+          <a href="mailto:roryrampersad@outlook.com">Email</a>
+          <a href="https://linkedin.com/in/roryrampersad/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://www.github.com/RoryR99" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://roryr99.github.io/RoryPortfolio/" target="_blank" rel="noreferrer">Portfolio</a>
+        </div>
+        <div class="hero-actions">
+          <a class="cta-button" href="#experience">View Experience</a>
+          <a class="ghost-button" href="#projects">See Projects</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel reveal" data-depth="0.16">
+        <div class="hero-card glass">
+          <div class="hero-card-top">
+            <p class="card-label">Current Focus</p>
+            <span class="status-pill">AVAILABLE FOR OPPORTUNITIES</span>
+          </div>
+          <h2>Business Intelligence + Data Systems</h2>
+          <div class="signal-list">
+            <div>
+              <span>Primary Role</span>
+              <strong>Business Intelligence Analyst</strong>
+            </div>
+            <div>
+              <span>Core Stack</span>
+              <strong>Python, SQL, Power BI, JavaScript</strong>
+            </div>
+            <div>
+              <span>Strengths</span>
+              <strong>Analytics, Automation, Operations, Leadership</strong>
+            </div>
+            <div>
+              <span>Academic Base</span>
+              <strong>Math + Business + Computing</strong>
+            </div>
+          </div>
+          <div class="mini-metrics">
+            <div class="metric-chip">
+              <span class="metric-chip-label">Years across analytics + ops</span>
+              <strong data-counter="4">0</strong>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip-label">Major roles</span>
+              <strong data-counter="3">0</strong>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip-label">Key certifications</span>
+              <strong data-counter="5">0</strong>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section summary-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Profile Snapshot</p>
+        <h2>Profile Snapshot</h2>
+      </div>
+      <div class="summary-grid">
+        <article class="summary-card glass reveal" data-tilt>
+          <p class="card-label">What I Do</p>
+          <h3>Build useful reporting and analytics systems.</h3>
+          <p>I clean data, define KPIs, automate reporting, and turn analysis into something teams can act on.</p>
+        </article>
+        <article class="summary-card glass reveal" data-tilt>
+          <p class="card-label">How I Work</p>
+          <h3>Pair technical execution with operational judgment.</h3>
+          <p>I've worked across analytics, public sector transformation, and software delivery, with a strong focus on execution.</p>
+        </article>
+        <article class="summary-card glass reveal" data-tilt>
+          <p class="card-label">What I Value</p>
+          <h3>Clear systems that help people work faster.</h3>
+          <p>I care about clarity, performance, and making technical work easier to use day to day.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Experience</h2>
+      </div>
+
+      <div class="experience-stack">
+        <article class="experience-card glass reveal">
+          <div class="experience-head">
+            <div>
+              <span class="card-label">Sep 2025 - Present</span>
+              <h3>Business Intelligence Analyst</h3>
+              <p class="company">SM Jaleel Ltd. / Trinidad and Tobago</p>
+            </div>
+            <div class="experience-tag">Current</div>
+          </div>
+          <ul class="detail-list">
+            <li>Unified data pipelines across 5+ sources, reducing reporting inconsistencies and cutting data preparation time by an estimated 30%.</li>
+            <li>Built 15+ KPIs and dimensional models tracking revenue, customer behavior, and operational throughput across 4 business units.</li>
+            <li>Delivered 8+ automated Power BI dashboards that replaced manual Excel reporting and reduced monthly reporting cycle time by about 40%.</li>
+            <li>Built a Geotab fleet analytics solution to track driver activity, route efficiency, and fleet utilization for better logistics visibility.</li>
+            <li>Worked with Sales, Finance, and Operations on demand-forecasting models that improved quarterly planning and resource allocation.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card glass reveal">
+          <div class="experience-head">
+            <div>
+              <span class="card-label">Oct 2023 - Nov 2024</span>
+              <h3>Project Support Officer</h3>
+              <p class="company">Ministry of Digital Transformation / Trinidad and Tobago</p>
+            </div>
+          </div>
+          <ul class="detail-list">
+            <li>Curated and published 20+ government datasets on Trinidad and Tobago's Open Data platform, maintaining data quality and alignment with open data standards.</li>
+            <li>Managed PMO documentation and project databases across active digital transformation initiatives, maintaining full reporting compliance.</li>
+            <li>Led Smartsheet adoption across the PMO by replacing legacy Excel workflows and building live tracking dashboards for 10+ stakeholders.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card glass reveal">
+          <div class="experience-head">
+            <div>
+              <span class="card-label">Aug 2023 - Oct 2023</span>
+              <h3>Software Developer Intern</h3>
+              <p class="company">SuperPharm Ltd. / Trinidad and Tobago</p>
+            </div>
+          </div>
+          <ul class="detail-list">
+            <li>Maintained SQL Server databases supporting a 30+ location retail chain, handling log management and routine upkeep.</li>
+            <li>Optimized SSIS migration pipelines, improving query performance by 20% and reducing response time by 15%.</li>
+            <li>Coordinated scanner and printer rollout across retail locations, handling device configuration with minimal disruption.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal" data-project>
+          <div class="project-top">
+            <h3><a href="https://tranquiltt.netlify.app/" target="_blank" rel="noreferrer">TranquilTT</a></h3>
+            <span class="project-badge">Featured</span>
+          </div>
+          <p>Mental wellness web and mobile app built for employees in Trinidad and Tobago. The project won 1st place at DIA Tech 4 TT Hackathon 2024.</p>
+          <div class="project-tech">HTML / CSS / JavaScript / Node.js</div>
+          <div class="project-links">
+            <a href="https://github.com/RoryR99/TranquilTT" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://tranquiltt.netlify.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            <a href="https://prezi.com/p/q-mppblmmvt6/tranquiltt/" target="_blank" rel="noreferrer">Pitch Deck</a>
+          </div>
+          <div class="project-expand">
+            Built as a product, not just a prototype, with equal attention to delivery, usability, and presentation.
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-project>
+          <div class="project-top">
+            <h3><a href="https://github.com/RoryR99/agfzb-CloudAppDevelopment_Capstone" target="_blank" rel="noreferrer">Car Dealership Review Platform</a></h3>
+            <span class="project-badge">Web App</span>
+          </div>
+          <p>Full-stack Django app for submitting, browsing, and filtering dealership reviews in one place.</p>
+          <div class="project-tech">Python / Django / SQLite / HTML / CSS / JavaScript</div>
+          <div class="project-links">
+            <a href="https://github.com/RoryR99/agfzb-CloudAppDevelopment_Capstone" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+          <div class="project-expand">
+            A straightforward example of backend logic, persistence, and user-facing CRUD workflows.
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-project>
+          <div class="project-top">
+            <h3><a href="https://github.com/RoryR99/Walmart-Retail-Sales-Analysis" target="_blank" rel="noreferrer">Walmart Retail Sales Analysis</a></h3>
+            <span class="project-badge">Analytics</span>
+          </div>
+          <p>Retail analysis project using data from 45 Walmart locations to explore performance and forecast monthly sales.</p>
+          <div class="project-tech">Python / NumPy / Pandas / Matplotlib / Seaborn</div>
+          <div class="project-links">
+            <a href="https://github.com/RoryR99/Walmart-Retail-Sales-Analysis" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+          <div class="project-expand">
+            Focused on seasonality, demand patterns, and the drivers behind store-level revenue performance.
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-project>
+          <div class="project-top">
+            <h3>Credit Card Fraud Detection Model</h3>
+            <span class="project-badge">Machine Learning</span>
+          </div>
+          <p>Fraud detection model developed in R with 84.7% accuracy using ensemble-style approaches.</p>
+          <div class="project-tech">R / Random Forest / XGBoost</div>
+          <div class="project-expand">
+            Built on an imbalanced transaction dataset with attention to fraud detection quality and false-negative risk.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>Technical Stack</h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-panel glass reveal">
+          <h3>Languages</h3>
+          <div class="pill-row">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>R</span>
+          </div>
+        </div>
+        <div class="skills-panel glass reveal">
+          <h3>Tools</h3>
+          <div class="pill-row">
+            <span>Power BI</span>
+            <span>Microsoft Excel</span>
+            <span>SQL Server</span>
+            <span>Visual Studio</span>
+            <span>RStudio</span>
+            <span>Smartsheet</span>
+          </div>
+        </div>
+        <div class="skills-panel glass reveal">
+          <h3>Libraries &amp; Frameworks</h3>
+          <div class="pill-row">
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+            <span>Django</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>XGBoost</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section edu-cert-grid" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Education + Certifications</p>
+        <h2>Education + Certifications</h2>
+      </div>
+      <div class="two-column">
+        <article class="glass info-panel reveal">
+          <h3>Education</h3>
+          <div class="education-item">
+            <span class="card-label">Jul 2024 - Nov 2024</span>
+            <h4>Postgraduate Diploma, Internet Governance and Regulations</h4>
+            <p>University of Mendoza / Mendoza, Argentina / Online</p>
+          </div>
+          <div class="education-item">
+            <span class="card-label">Sep 2019 - Apr 2023</span>
+            <h4>Bachelor of Mathematics and Business Administration (Honours), Computing (Minor)</h4>
+            <p>University of Waterloo / Ontario, Canada</p>
+          </div>
+        </article>
+
+        <article class="glass info-panel reveal">
+          <h3>Certifications</h3>
+          <div class="pill-row certifications">
+            <span>Introduction to Cybersecurity and Risk Management</span>
+            <span>Google Project Management</span>
+            <span>IBM Full Stack Software Developer</span>
+            <span>Applied Data Science with Python</span>
+            <span>Career Essentials in Data Analysis and Software Engineering</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section accessory-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Extras</p>
+        <h2>Interactive Extras</h2>
+      </div>
+      <div class="accessory-grid">
+        <div class="glass accessory-card reveal">
+          <p class="card-label">Career Path Selector</p>
+          <div class="path-selector" role="tablist" aria-label="Career Path Selector">
+            <button class="path-tab is-active" type="button" data-path="analytics">Analytics</button>
+            <button class="path-tab" type="button" data-path="operations">Operations</button>
+            <button class="path-tab" type="button" data-path="software">Software</button>
+            <button class="path-tab" type="button" data-path="leadership">Leadership</button>
+          </div>
+          <div class="path-display">
+            <p class="path-kicker" id="pathKicker">Best match for data and BI roles</p>
+            <h3 id="pathTitle">Analytics</h3>
+            <p id="pathDescription">Building dashboards, KPI models, forecasting views, and reporting pipelines that teams can actually use.</p>
+            <div class="path-meta">
+              <div>
+                <span>Key tools</span>
+                <strong id="pathTools">Power BI, SQL, Python, Excel</strong>
+              </div>
+              <div>
+                <span>Best evidence</span>
+                <strong id="pathEvidence">SM Jaleel dashboards, KPI models, demand forecasting</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="glass terminal-card reveal" id="contact">
+          <p class="card-label">Contact</p>
+          <div class="contact-links">
+            <a href="mailto:roryrampersad@outlook.com">Email</a>
+            <a href="https://linkedin.com/in/roryrampersad/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.github.com/RoryR99" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://roryr99.github.io/RoryPortfolio/" target="_blank" rel="noreferrer">Portfolio</a>
+          </div>
+          <div class="terminal-output" id="terminalOutput"></div>
+          <label class="terminal-input-row">
+            <span>&gt;</span>
+            <input id="terminalInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal input" value="contact">
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <a href="mailto:roryrampersad@outlook.com">roryrampersad@outlook.com</a>
+      / <a href="https://linkedin.com/in/roryrampersad/" target="_blank" rel="noreferrer">LinkedIn</a>
+      / <a href="https://www.github.com/RoryR99" target="_blank" rel="noreferrer">GitHub</a>
+      / <a href="https://roryr99.github.io/RoryPortfolio/" target="_blank" rel="noreferrer">Portfolio</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
